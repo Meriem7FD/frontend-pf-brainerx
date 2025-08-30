@@ -1,0 +1,42 @@
+.cta {
+  background: linear-gradient(89.97deg, #002853 1.84%, #040C18 102.67%);
+  padding: 60px 40px; 
+}
+
+.box {
+  padding: 40px;
+  background: linear-gradient(89.97deg, #AE67FA 1.84%, #F49867 102.67%);
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cta-text small {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.cta-text h2 {
+  font-size: 18px;
+  font-weight: 600;
+  max-width: 600px;
+  line-height: 1.4;
+}
+
+.cta-btn {
+  background: black;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 9999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #333;
+}

@@ -1,0 +1,160 @@
+.navbar {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 20px 40px;
+  background: linear-gradient(89.97deg, #002853 1.84%, #040C18 102.67%);
+  position: relative;
+}
+
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.logo {
+  width: 62px;
+  height: auto;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.nav-links li a:hover {
+  color: #FF4820;
+}
+
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.btn-signin {
+  background: transparent;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-signup {
+  padding: 10px 20px;
+  background: #FF4820;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  background: #002853;
+  position: absolute;
+  top: 70px;
+  right: 0;
+  width: 220px;
+  padding: 20px;
+  gap: 20px;
+  border-radius: 8px 0 0 8px;
+}
+
+.mobile-menu.open {
+  display: flex;
+}
+
+.nav-links-mobile {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left; 
+}
+
+.nav-links-mobile li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-links-mobile li a:hover {
+  color: #FF4820;
+}
+
+.auth-buttons-mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.auth-buttons-mobile .btn-signin {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.auth-buttons-mobile .btn-signin:hover {
+  background: #e13b16;
+  color: white;
+}
+
+.auth-buttons-mobile .btn-signupp {
+ background: transparent;
+  border: 1px solid white;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.auth-buttons-mobile .btn-signupp:hover {
+  background: #e13b16;
+}
+
+
+@media (max-width: 768px) {
+  .nav-links,
+  .nav-right {
+    display: none; 
+  }
+
+  .menu-toggle {
+    display: block; 
+  }
+}

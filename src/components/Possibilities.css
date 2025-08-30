@@ -1,0 +1,108 @@
+.possibilities {
+  background: linear-gradient(90deg, #002853 1%, #040C18 95%);
+
+
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.possibilities-container {
+  background: #042c54; 
+  padding: 40px;
+  max-width: 1063px; 
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+.possibilities-header{
+    display: flex;
+  justify-content: space-between; 
+  align-items: flex-start;        
+  gap: 40px;                      
+  margin-bottom: 40px;
+  padding-right:  40px;
+}
+
+.possibilities-header h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.possibilities-header h3::before {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 3px;
+  background: #ff8a71; 
+  margin-bottom: 10px;
+}
+
+
+.possibilities-header p {
+  color: #81AFDD;
+  line-height: 1.6;
+  font-size: 15px;
+  max-width: 900px;
+}
+
+
+.possibilities-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.possibilities-title h2 {
+  font-size: 28px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #AE67FA 0%, #F49867 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.possibilities-title a {
+  color: #ff8a71;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.possibilities-title a:hover {
+  text-decoration: underline;
+}
+
+
+.possibilities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.card h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  position: relative;
+  padding-bottom: 40px;
+}
+
+.card h3::before {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 3px;
+  background: #ff8a71;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #81AFDD;
+  line-height: 1.5;
+  font-size: 14px;
+}

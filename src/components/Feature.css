@@ -1,0 +1,142 @@
+.feature-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 40px;
+  color: white;
+   background: linear-gradient(89.97deg, #002853 1.84%, #040C18 102.67%);
+  padding-right: 80px;  
+}
+
+.feature-left {
+  flex: 1;
+  margin-right: 40px;
+}
+
+.feature-heading {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.4;
+  background: linear-gradient(89.97deg, #AE67FA 1.84%, #F49867 102.67%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.feature-sub {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #F49867;
+  cursor: pointer;
+}
+
+.feature-right {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 590px;   
+  max-height: 428px;  
+  overflow: hidden;   
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.feature-title {
+  font-size: 16px;
+  font-weight: 600;
+  min-width: 180px;
+  max-width: 180px;     
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;   
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  position: relative;
+}
+
+.feature-title::before {
+  content: "";
+  display: block;
+  width: 40px;   
+  height: 4px;   
+  background: linear-gradient(90deg, #AE67FA, #F49867);
+  margin-bottom: 7px;  
+  border-radius: 3px;
+}
+
+
+.feature-text {
+  font-size: 14px;
+  color: #b0b0b0;
+  line-height: 1.6;
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;   
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 1024px) {
+  .feature-container {
+    flex-direction: column; 
+    padding: 30px 20px;
+  }
+
+  .feature-left {
+    margin-right: 0;
+    margin-bottom: 30px; 
+    text-align: center;  
+  }
+
+  .feature-heading {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+
+  .feature-sub {
+    font-size: 13px;
+  }
+
+  .feature-right {
+    max-width: 100%;   
+    max-height: none;  
+    gap: 20px;
+  }
+
+  .feature-item {
+    flex-direction: column; 
+  }
+
+  .feature-title {
+    min-width: auto;
+    max-width: 100%;
+    font-size: 15px;
+  }
+
+  .feature-text {
+    font-size: 13px;
+    -webkit-line-clamp: unset; 
+  }
+}
+
+@media (max-width: 480px) {
+  .feature-heading {
+    font-size: 20px;
+  }
+
+  .feature-title {
+    font-size: 14px;
+  }
+
+  .feature-text {
+    font-size: 12px;
+  }
+}
+
+

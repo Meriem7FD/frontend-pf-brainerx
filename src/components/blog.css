@@ -1,0 +1,111 @@
+.blog {
+  padding: 60px 100px;
+   background: linear-gradient(89.97deg, #002853 1.84%, #040C18 102.67%);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.blog-header h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  line-height: 1.3;
+
+  background: linear-gradient(89.97deg, #AE67FA 1.84%, #F49867 102.67%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+
+
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: minmax(200px, auto);
+  gap: 25px;
+}
+
+.blog-card {
+  background-color: #0c1b2a;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-8px);
+}
+
+.blog-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+
+.blog-card-large {
+  grid-column: span 1;
+  grid-row: span 2;   
+}
+
+.blog-card-large img {
+  height: 100%; 
+  object-fit: cover;
+}
+
+.blog-content {
+  padding: 15px 20px;
+}
+
+.blog-content .date {
+  font-size: 0.9rem;
+  color: #aaa;
+  margin-bottom: 25px;
+}
+
+.blog-content h3 {
+  font-size: 1rem;
+  margin-bottom: 30px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.blog-content a {
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: #ffffff;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.blog-content a:hover {
+  opacity: 1;
+}
+
+
+@media (max-width: 1024px) {
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .blog-card-large {
+    grid-column: span 1;
+    grid-row: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .blog {
+    padding: 40px 20px;
+  }
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+  .blog-card-large {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+}
